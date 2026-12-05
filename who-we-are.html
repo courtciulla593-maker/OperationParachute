@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who we are | Operation Parachute</title>
+<meta name="description" content="Meet Parachute Shelters and Parachute Villages, the team behind Operation Parachute, and see our modular partner's operating case study.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.phead .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.art{display:grid;place-items:center}
+.art img{width:min(100%,260px);height:auto}
+@media(max-width:760px){.art img{width:140px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Parachute Shelters home"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Main"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html">How it works</a><a href="what-we-do.html">What we do</a><a href="who-we-are.html" aria-current="page">Who we are</a></nav>
+  </div>
+</header>
+
+<section class="band phead photo" style="background-image:url('images/covered-walkway.jpg')">
+  <div class="wrap">
+    <div>
+      <p class="kicker">The people behind Operation Parachute</p>
+      <h1>Who we are</h1>
+      <p class="lead">A modular housing team on a mission to build once and serve twice.</p>
+    </div>
+    <div class="art"><img src="logo.png" alt="Parachute Shelters logo: a house descending under a stars and stripes parachute"></div>
+  </div>
+</section>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
+.stats div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stats dt{font-family:"Saira Stencil One",sans-serif;font-size:clamp(28px,3vw,38px);color:var(--canopy);line-height:1;white-space:nowrap}
+.stats dd{margin:6px 0 0;color:var(--mute);font-size:15px}
+.badge{display:inline-block;font-size:13px;font-weight:800;color:#fff;background:var(--olive);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+@media(max-width:760px){.case{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap grid2">
+    <div>
+      <h2>Two organizations, one mission</h2>
+      <p class="lead">Operation Parachute is delivered by a commercial integrator and a mission-driven operator, kept legally separate with independent boards and finances.</p>
+      <p>Our team brings experience in factory-built modular construction, operations and housing development, and we work alongside developers, general contractors, local governments, the VA and veteran service providers from the first site visit.</p>
+    </div>
+    <div style="display:grid;gap:16px">
+      <div class="card"><h3>Parachute Shelters</h3><p>The for-profit development and transition integrator. Workforce demand, land, entitlements, modular procurement, village activation, Phase I oversight and the structured handoff.</p></div>
+      <div class="card"><h3>Parachute Villages</h3><p>The nonprofit veteran housing platform. Veteran intake, housing operations, service coordination, outcomes and permanent-housing exits after the transition.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band soft">
+  <div class="wrap case">
+    <div>
+      <span class="badge">Case study</span>
+      <h2>Proven, not conceptual</h2>
+      <p class="lead">We have already delivered this standard: the Victorville Wellness Center in Victorville, California, a built and operating modular campus from Connect Homes, now part of our company.</p>
+      <p>It combines private sleeping rooms, dining, classrooms, community space and an on-site medical clinic around landscaped courtyards. The same build that recruits electricians can house veterans for years.</p>
+    </div>
+    <dl class="stats">
+      <div><dt>110</dt><dd>Private sleeping rooms</dd></div>
+      <div><dt>170</dt><dd>Beds</dd></div>
+      <div><dt>26,000</dt><dd>Square feet, approximately</dd></div>
+      <div><dt>2023</dt><dd>Year completed, with an on-site clinic</dd></div>
+    </dl>
+  </div>
+</section>
+<style>
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figure.big{grid-column:span 2;grid-row:span 2}
+.gallery figure.big img{aspect-ratio:auto;flex:1;min-height:0;height:100%}
+.gallery figure.map{grid-column:span 2}.gallery figure.map img{object-fit:contain;background:#fff;aspect-ratio:auto;height:260px}
+.gallery figcaption{padding:12px 14px;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}.gallery figure.map{grid-column:auto}.gallery figure.big{grid-column:auto;grid-row:auto}.gallery figure.big img{aspect-ratio:4/3;height:auto}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>Inside the Victorville campus</h2>
+    <p class="lead">Private rooms, service buildings and courtyards working together on one modular campus.</p>
+    <div class="gallery">
+      <figure class="big"><img src="images/courtyard.jpg" alt="Modular community building with ramps and a covered porch beside a green lawn" loading="lazy"><figcaption>Community buildings</figcaption></figure>
+      <figure><img src="images/private-room.jpg" alt="Private sleeping room with a built-in bed and a tall window" loading="lazy"><figcaption>Private room + bathroom, residential standard</figcaption></figure>
+      <figure><img src="images/aerial-campus.jpg" alt="Aerial view of rows of blue and white modular buildings" loading="lazy"><figcaption>Campus from above</figcaption></figure>
+      <figure><img src="images/building-900.jpg" alt="Courtyard with benches between blue modular service buildings" loading="lazy"><figcaption>Supportive services courtyard</figcaption></figure>
+      <figure><img src="images/computer-room.jpg" alt="Classroom with computer workstations and windows" loading="lazy"><figcaption>Classroom and computer lab</figcaption></figure>
+      <figure><img src="images/covered-walkway.jpg" alt="Covered walkway along a modular building next to a lawn" loading="lazy"><figcaption>Covered, accessible walkways</figcaption></figure>
+      <figure><img src="images/residential-building.jpg" alt="Blue and white modular building under a wide sky" loading="lazy"><figcaption>Residential module</figcaption></figure>
+      <figure><img src="images/service-deck.jpg" alt="Deck and ramp leading to modular buildings with murals" loading="lazy"><figcaption>Decks and ramps between buildings</figcaption></figure>
+      <figure><img src="images/lawn-and-rows.jpg" alt="Lawn with rows of modular housing units in the background" loading="lazy"><figcaption>Housing clusters around courtyard</figcaption></figure>
+      <figure><img src="images/dusk-lawn.jpg" alt="Campus lawn and buildings at dusk" loading="lazy"><figcaption>Campus</figcaption></figure>
+      <figure class="map"><img src="images/campus-directory.png" alt="Campus directory map showing housing blocks, dining hall, classrooms, medical clinic and gardens" loading="lazy"><figcaption>Campus directory</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="band next">
+  <div class="wrap">
+    <h2>Help us launch the first village.</h2>
+    <a class="btn primary" href="what-we-do.html#contact">Contact us</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Footer"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html">How it works</a><a href="what-we-do.html">What we do</a><a href="who-we-are.html">Who we are</a></nav>
+    <span>&copy; 2026 Parachute Shelters</span>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

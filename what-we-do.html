@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What we do | Operation Parachute</title>
+<meta name="description" content="Parachute Shelters plans, delivers and transitions dual-purpose modular villages for data center workforces and veterans. Contact us to start.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.phead .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.art{display:grid;place-items:center}
+.art img{width:min(100%,260px);height:auto}
+@media(max-width:760px){.art img{width:140px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Parachute Shelters home"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Main"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html">How it works</a><a href="what-we-do.html" aria-current="page">What we do</a><a href="who-we-are.html">Who we are</a></nav>
+  </div>
+</header>
+
+<section class="band phead photo" style="background-image:url('images/residential-building.jpg')">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Parachute Shelters: Modular Housing Solutions</p>
+      <h1>What we do</h1>
+      <p class="lead">We turn a temporary construction need into durable community infrastructure, without compromising the project's immediate needs.</p>
+    </div>
+    <div class="art"><img src="logo.png" alt="Parachute Shelters logo: a house descending under a stars and stripes parachute"></div>
+  </div>
+</section>
+
+<style>
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font-size:16px;font-family:inherit;line-height:1.4;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+#sent{display:none;background:var(--bg);border-left:4px solid var(--olive);padding:14px 16px;border-radius:8px}
+.ask{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.ask div{background:var(--sky);border-radius:14px;padding:18px;text-align:center}
+.ask b{display:block;font-family:"Saira Stencil One",sans-serif;font-weight:400;font-size:22px;color:var(--canopy)}
+@media(max-width:600px){.ask{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>One point of accountability</h2>
+    <p class="lead">Parachute Shelters is the development and transition integrator. We own the plan from workforce demand to the day the keys pass to the veteran operator.</p>
+    <div class="grid3">
+      <div class="rule"><h3>Workforce demand modeling</h3><p>Housing capacity sized to your labor curve, mobilization dates and peak headcount.</p></div>
+      <div class="rule"><h3>Land strategy and entitlements</h3><p>Site control and an approval path that works for both the workforce phase and long-term veteran housing.</p></div>
+      <div class="rule"><h3>Village design and procurement</h3><p>Code-compliant, conversion-ready modular homes and community buildings, delivered in repeatable phases.</p></div>
+      <div class="rule"><h3>Mobilization and operations</h3><p>Site development coordination, village activation and Phase I operating oversight.</p></div>
+      <div class="rule"><h3>Structured handoff</h3><p>A pre-negotiated transfer to a named 501(c)(3) veteran housing operator, with services funded before the switch.</p></div>
+      <div class="rule"><h3>Pilot markets</h3><p>Screening Arizona, Texas, Utah, Virginia and North Carolina, with site selection driven by evidence.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band soft" id="contact">
+  <div class="wrap grid2">
+    <div>
+      <h2>Contact us</h2>
+      <p class="lead">The ask is simple. Give us three things:</p>
+      <div class="ask"><div><b>A site</b></div><div><b>Peak headcount</b></div><div><b>Construction window</b></div></div>
+      <p>We deliver the land strategy, village design, mobilization plan, operating partner and the named 501(c)(3) recipient.</p>
+      <p>Email <a href="mailto:info@operationparachute.com">info@operationparachute.com</a> or send a note with the form.</p>
+      <p class="note">Sample email address shown; replace with your real inbox before launch.</p>
+    </div>
+    <form id="f" novalidate>
+      <label>Name<input id="nm" name="name" autocomplete="name" required></label>
+      <label>Company<input id="co" name="company" autocomplete="organization"></label>
+      <label>Email<input id="em" name="email" type="email" autocomplete="email" required></label>
+      <label>I am a
+        <select id="role" name="role">
+          <option>Data center owner, developer or hyperscaler</option>
+          <option>General contractor or trade partner</option>
+          <option>Investor</option>
+          <option>Veteran housing or service provider</option>
+          <option>Public official or agency</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea id="msg" name="message" placeholder="Site location, peak headcount, construction window"></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+<script>
+{
+  const to = 'info@operationparachute.com';
+  const f = document.getElementById('f');
+  const out = document.getElementById('sent');
+  const v = id => document.getElementById(id).value.trim();
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    out.style.display = 'block';
+    if (!v('nm') || !v('em').includes('@')) { out.textContent = 'Please add your name and a valid email.'; return; }
+    const body = 'Name: ' + v('nm') + '\nCompany: ' + v('co') + '\nEmail: ' + v('em') + '\nRole: ' + v('role') + '\n\n' + v('msg');
+    try { window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Operation Parachute inquiry') + '&body=' + encodeURIComponent(body); } catch (err) {}
+    out.textContent = 'Your email app should open with this message ready to send. If it does not, write to ' + to + '.';
+  });
+}
+</script>
+<section class="band next">
+  <div class="wrap">
+    <h2>Meet the team and see the proof.</h2>
+    <a class="btn primary" href="who-we-are.html">Who we are</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Footer"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html">How it works</a><a href="what-we-do.html">What we do</a><a href="who-we-are.html">Who we are</a></nav>
+    <span>&copy; 2026 Parachute Shelters</span>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

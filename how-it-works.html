@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | Operation Parachute</title>
+<meta name="description" content="How Operation Parachute works: plan the village, house the data center workforce, transition, and open a long-term veteran village.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.phead .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.art{display:grid;place-items:center}
+.art img{width:min(100%,260px);height:auto}
+@media(max-width:760px){.art img{width:140px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Parachute Shelters home"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Main"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="what-we-do.html">What we do</a><a href="who-we-are.html">Who we are</a></nav>
+  </div>
+</header>
+
+<section class="band phead photo" style="background-image:url('images/aerial-campus.jpg')">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Build once. Serve twice.</p>
+      <h1>How it works</h1>
+      <p class="lead">Each village is designed for the workforce that builds the data center, then the veterans who call it home next.</p>
+    </div>
+    <div class="art"><img src="logo.png" alt="Parachute Shelters logo: a house descending under a stars and stripes parachute"></div>
+  </div>
+</section>
+
+<style>
+.track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.track::before{content:"";position:absolute;left:6%;right:6%;top:52px;border-top:3px dashed var(--line)}
+.dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;background:var(--olive);margin-bottom:16px;position:relative}
+.stop:nth-child(2) .dot{background:var(--olive)}
+.stop:nth-child(3) .dot{background:var(--mute)}
+.stop:nth-child(4) .dot{background:var(--canopy)}
+.when{font-size:14px;font-weight:700;color:var(--canopy);margin:0 0 8px}
+@media(max-width:1000px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}.track::before{display:none}}
+@media(max-width:600px){.track{grid-template-columns:1fr}}
+.steps{margin:0;padding-left:22px;display:grid;gap:10px;color:var(--mute)}
+.steps b{color:var(--ink)}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>One village, planned for two missions</h2>
+    <div class="track">
+      <div class="stop card"><div class="dot">1</div><p class="when">Preconstruction</p><h3>Plan and develop</h3><p>Housing is built into the project schedule, land strategy, permitting, design and financing.</p></div>
+      <div class="stop card"><div class="dot">2</div><p class="when">About 18 to 36 months</p><h3>Workforce village</h3><p>Construction crews live in private rooms near the project gate, in a safe and professionally managed village.</p></div>
+      <div class="stop card"><div class="dot">3</div><p class="when">About 3 to 9 months</p><h3>Transition</h3><p>Workforce occupancy steps down, adaptations are completed and the assets transfer to the nonprofit operator.</p></div>
+      <div class="stop card"><div class="dot">4</div><p class="when">Long term</p><h3>Veteran village</h3><p>Housing, case management, benefits navigation, employment support and pathways to permanent homes.</p></div>
+    </div>
+    <p class="note" style="margin-top:16px">Timelines are typical and vary by project.</p>
+  </div>
+</section>
+<section class="band soft">
+  <div class="wrap grid2">
+    <div>
+      <h2>From first call to first veteran</h2>
+      <p class="lead">Every project passes two tests before capital is committed: the site must work for the data center, and it must work for long-term residential use and veteran services.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Qualify the opportunity.</b> Workforce scale, schedule, housing shortage, local veteran need and long-term land use.</li>
+      <li><b>Feasibility and concept design.</b> Labor demand, site, utilities, code pathway, unit mix, costs and disposition.</li>
+      <li><b>Structure the partnership.</b> Commercial, land, operating and transition agreements signed before deployment.</li>
+      <li><b>Permit, procure and deploy.</b> Standard specifications adapted to the site and the construction schedule.</li>
+      <li><b>Operate Phase I.</b> Occupancy, maintenance, security, transportation and reporting to the construction team.</li>
+      <li><b>Prepare the transition.</b> Services funded, adaptations complete, residential approvals in hand.</li>
+      <li><b>Transfer and activate Phase II.</b> Veterans enroll through coordinated referral channels.</li>
+      <li><b>Measure and replicate.</b> Verified outcomes from both phases feed a national playbook.</li>
+    </ol>
+  </div>
+</section>
+<section class="band next">
+  <div class="wrap">
+    <h2>See what Parachute Shelters delivers.</h2>
+    <a class="btn primary" href="what-we-do.html">What we do</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="logo.png" alt=""> Parachute Shelters</a>
+    <nav aria-label="Footer"><a href="index.html">Mission</a><a href="developer-wins.html">Developer wins</a><a href="how-it-works.html">How it works</a><a href="what-we-do.html">What we do</a><a href="who-we-are.html">Who we are</a></nav>
+    <span>&copy; 2026 Parachute Shelters</span>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
